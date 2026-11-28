@@ -1,6 +1,5 @@
 # 小智 ESP32-S3 CAM 开发板
 
-![扩展板](./hardware/board-overview.jpg)
 
 一块带摄像头的 ESP32-S3 AI 语音开发板，2.0 寸屏，跑小智。这个仓库是它的完整资料归档：源码、固件、原理图、接线图、烧录与配网文档，都按用途整理好了。
 
@@ -26,10 +25,6 @@
 - 自定义唤醒词、字体、表情、聊天背景
 - 支持 ESP32 全系列，包括 C3、C5、C6、S3、P4
 
-## 这块板
-
-![尺寸图](./hardware/board-dimensions.png)
-
 ESP32-S3 主控，板载摄像头，2.0 寸 IPS 屏（240×320，ST7789 驱动）。板上有 CH341 串口芯片，所以要先装驱动才能烧录。原理图在 [schematic-esp32s3-cam-v2.pdf](./hardware/schematic-esp32s3-cam-v2.pdf)。
 
 面包板 DIY 版本的引脚和接线：
@@ -52,21 +47,6 @@ ESP32-S3 主控，板载摄像头，2.0 寸 IPS 屏（240×320，ST7789 驱动�
 
 `docs` —— 配网说明、烧录步骤、二次开发参数、烧录接口说明。
 
-`media` —— 三个视频：聊天演示、套件安装、烧录操作。
-
-## 烧录
-
-先装 CH341 驱动（资料包里的 CH341SER.EXE），再用乐鑫的 flash_download_tool 烧 bin 文件。
-
-板子上有两个 Type-C 接口，都能烧，只是软件里选的串口不一样：
-
-![两个接口](./docs/flash-interface.png)
-
-烧录软件里的参数按这样设：
-
-![烧录画面](./docs/flash-steps.png)
-
-烧完第一次开机要配网，步骤在 [wifi-setup.docx](./docs/wifi-setup.docx)。配网时板子会开热点，手机连上去填 Wi-Fi 密码就行。
 
 ## 固件怎么挑
 
